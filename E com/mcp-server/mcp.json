@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "nike-inventory": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "./mcp-server",
+      "env": {
+        "BACKEND_URL": "http://localhost:4000",
+        "MCP_AGENT_ID": "nike-ops-agent",
+        "MCP_AGENT_API_KEY": "nike-agent-op-2026-secret"
+      }
+    }
+  }
+}
